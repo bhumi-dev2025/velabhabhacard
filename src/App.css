@@ -1,0 +1,196 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #FDF6E3;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 0 2rem;
+}
+
+#root {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Top Bar */
+.topbar {
+  background: #8B1A1A;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 16px 20px;
+  border-radius: 16px;
+}
+
+.topbar-icon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.topbar-center {
+  flex: 1;
+  text-align: center;
+}
+
+.topbar-title {
+  color: #FDF6E3;
+  font-size: clamp(0.85rem, 3vw, 1.2rem);
+  font-weight: 700;
+}
+
+.topbar-sub {
+  color: #f5c8a0;
+  font-size: clamp(0.65rem, 2vw, 0.8rem);
+  margin-top: 2px;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e8d5a3;
+  padding: 18px 20px;
+  margin: 0 16px 14px;
+}
+
+.card-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8B1A1A;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.divider {
+  height: 1px;
+  background: #f0e4c8;
+  margin: 0 0 14px;
+}
+
+/* Upload Area */
+.upload-area {
+  border: 2px dashed #e8d5a3;
+  border-radius: 12px;
+  padding: 24px 16px;
+  text-align: center;
+  cursor: pointer;
+  background: #FDF6E3;
+  transition: border-color 0.2s, background 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.upload-area:hover, .upload-area:active {
+  border-color: #8B1A1A;
+  background: #faefd6;
+}
+.upload-icon { font-size: 30px; margin-bottom: 6px; }
+.upload-text { color: #8B1A1A; font-size: 15px; font-weight: 600; }
+.upload-sub { color: #b89a6a; font-size: 12px; margin-top: 3px; }
+.upload-done { color: #1a7a4a; font-size: 13px; margin-top: 6px; font-weight: 600; }
+
+/* Name Input */
+.name-input {
+  width: 100%;
+  background: #FDF6E3;
+  border: 1.5px solid #e8d5a3;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 15px;
+  color: #3a1a00;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.name-input::placeholder { color: #c4a97a; }
+.name-input:focus { border-color: #8B1A1A; }
+
+/* Buttons */
+.btn-row { display: flex; gap: 10px; margin: 0 16px 14px; }
+
+.btn-generate {
+  flex: 1;
+  background: #8B1A1A;
+  color: #FDF6E3;
+  border: none;
+  border-radius: 12px;
+  padding: 13px 20px;
+  font-size: clamp(14px, 3vw, 16px);
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s;
+}
+.btn-generate:active { background: #6e1414; }
+.btn-generate:disabled { background: #c9b89a; cursor: not-allowed; border-radius: 12px; }
+
+.btn-download {
+  flex: 1;
+  background: #1a7a4a;
+  color: #e8f8f0;
+  border: none;
+  border-radius: 12px;
+  padding: 13px 20px;
+  font-size: clamp(14px, 3vw, 16px);
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s;
+}
+.btn-download:active { background: #145c38; }
+
+/* Preview */
+.preview-wrap {
+  margin: 0 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid #e8d5a3;
+  background: #f5ead0;
+}
+.preview-header {
+  background: #8B1A1A;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.preview-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+}
+.preview-label {
+  color: #f5c8a0;
+  font-size: 11px;
+  margin-left: auto;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.preview-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.empty-msg {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #c4a97a;
+  font-size: clamp(13px, 3vw, 15px);
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .card { margin: 0 10px 12px; padding: 14px; }
+  .btn-row { margin: 0 10px 12px; flex-direction: column; }
+  .preview-wrap { margin: 0 10px; }
+}
