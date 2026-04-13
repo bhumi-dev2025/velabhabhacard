@@ -82,7 +82,7 @@ export default function App() {
       <div className="topbar">
         <span className="topbar-icon">🙏</span>
         <div className="topbar-center">
-          <div className="topbar-title">વેલાભાભ પરિવાર તમારુ હાર્દિક સ્વાગત કરે છે.</div>
+          <div className="topbar-title">વેલાભાભા પરિવાર તમારુ હાર્દિક સ્વાગત કરે છે.</div>
           <div className="topbar-sub">૨૧ કુંડી મહાયજ્ઞ</div>
         </div>
         <span className="topbar-icon">🙏</span>
@@ -106,7 +106,7 @@ export default function App() {
         <input
           className="name-input"
           type="text"
-          placeholder="દા.ત. અજય પીપળીયા"
+          placeholder="દા.ત. કેયુર પીપલીયા"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
